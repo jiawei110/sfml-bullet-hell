@@ -8,4 +8,4 @@ Mathematical formulas drive the bullet paths and the way characters move.
 
 ![End screen](images/bullet-hell-end.jpg)
 
-The source code is not in this repository yet.
+The source code is not in this repository.
